@@ -1,50 +1,78 @@
-# React + TypeScript + Vite
+# pokemon-site
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> **Project status: scaffold / starter template.**  
+> This repository currently contains the default Vite + React + TypeScript starter application. It is not yet a Pokémon website, and no Pokémon-specific features or integrations have been implemented.
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+This repository is the starting point for a future Pokémon-themed web application. At its current stage, it provides a minimal frontend development environment with React, TypeScript, Vite, and ESLint.
 
-## Expanding the ESLint configuration
+The application currently renders the standard Vite/React starter screen, including the example counter and links to the React and Vite websites.
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+## Technology stack
 
-- Configure the top-level `parserOptions` property like this:
+- **React 18** — UI library
+- **TypeScript 5** — static typing
+- **Vite 6** — development server and build tooling
+- **@vitejs/plugin-react-swc** — React Fast Refresh powered by SWC
+- **ESLint 9** — code linting
+- **react-hooks / react-refresh ESLint plugins** — React-specific lint rules
 
-```js
-export default tseslint.config({
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
+## Getting started
+
+### Prerequisites
+
+- Node.js
+- npm
+
+### Install dependencies
+
+```bash
+npm install
 ```
 
-- Replace `tseslint.configs.recommended` to `tseslint.configs.recommendedTypeChecked` or `tseslint.configs.strictTypeChecked`
-- Optionally add `...tseslint.configs.stylisticTypeChecked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and update the config:
+### Start the development server
 
-```js
-// eslint.config.js
-import react from 'eslint-plugin-react'
-
-export default tseslint.config({
-  // Set the react version
-  settings: { react: { version: '18.3' } },
-  plugins: {
-    // Add the react plugin
-    react,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended rules
-    ...react.configs.recommended.rules,
-    ...react.configs['jsx-runtime'].rules,
-  },
-})
+```bash
+npm run dev
 ```
+
+Vite will print the local development URL in the terminal.
+
+## Available scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Starts the Vite development server. |
+| `npm run build` | Runs TypeScript project builds and creates the production bundle. |
+| `npm run lint` | Runs ESLint against the project. |
+| `npm run preview` | Serves the production build locally for preview. |
+
+## Current project structure
+
+The repository follows the standard Vite React + TypeScript starter structure. The main application files include:
+
+- `index.html` — HTML entry document.
+- `src/main.tsx` — React application entry point; mounts the app using `createRoot` and `StrictMode`.
+- `src/App.tsx` — starter application component with the example counter.
+- `src/App.css` and `src/index.css` — application and global starter styles.
+- `vite.config.ts` — Vite configuration with the React SWC plugin.
+- `package.json` — dependencies and npm scripts.
+
+## Implementation status
+
+| Area | Status |
+| --- | --- |
+| React application bootstrap | Implemented |
+| TypeScript configuration | Present |
+| Vite development/build setup | Present |
+| ESLint configuration | Present |
+| Pokémon-related UI or features | Not implemented |
+| Pokémon API integration | Not implemented |
+| Routing | Not implemented |
+| Backend or database | Not implemented |
+| Automated tests | No test setup identified |
+
+## Notes
+
+This README documents the repository as it exists today. It intentionally does not describe planned Pokémon features as implemented functionality. Update this document as the project develops and new features are added.
